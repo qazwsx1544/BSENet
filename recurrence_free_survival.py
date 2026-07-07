@@ -59,7 +59,8 @@ C_cens = [(9, 1.00), (15, 0.74), (21, 0.74), (23, 0.74)]
 # ----------------------------------------------------------------------
 # 绘图
 # ----------------------------------------------------------------------
-fig, ax = plt.subplots(figsize=(11, 6), dpi=150)
+DPI = 600
+fig, ax = plt.subplots(figsize=(11, 6), dpi=DPI)
 fig.patch.set_facecolor("white")
 ax.set_facecolor("white")
 
@@ -124,5 +125,5 @@ leg.get_title().set_fontweight("bold")
 plt.tight_layout()
 plt.subplots_adjust(right=0.78)
 OUT = "recurrence_free_survival.png"
-plt.savefig(OUT, dpi=150, facecolor="white", bbox_inches="tight")
-print("saved:", OUT)
+plt.savefig(OUT, dpi=DPI, facecolor="white", bbox_inches="tight")
+print("saved:", OUT, "@", DPI, "dpi")
